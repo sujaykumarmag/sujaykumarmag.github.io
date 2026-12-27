@@ -39,7 +39,7 @@ Worked on deep-learning-based patient stratification in clinical trials.
 <span style="color: #008080;">Bachelor’s Capstone Project — AstraZeneca R&amp;D IT Team</span><br/>
 <strong>AstraZeneca (R&amp;D IT)</strong>, February 2024 - May 2024<br/>
 <p style="padding-left: 40px; text-align: justify;">
-<a href="https://github.com/sujaykumarmag/DSP">Deep Synergy Prediction (DSP)</a> introduces a novel approach to the drug-drug interaction task, leveraging a multi-head GIN-GAT network called Multi-Deep DDS. Benchmarked on ULTRA3G, the work evaluates performance using MRR (Mean Reciprocal Rank) and Hits@10.
+<a href="https://github.com/sujaykumarmag/DSP">Deep Synergy Prediction (DSP)</a> a drug-drug interaction task, using a multi-head GIN-GAT graph representation models and benchmarked on ULTRA3G (pre-trained KG embeddings), using MRR (Mean Reciprocal Rank) and Hits@10.
 </p>
 </li>
 
