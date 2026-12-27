@@ -23,15 +23,36 @@ Contact email id: sujaykumar dot reddym at gmail dot com
 <ul>
 
 <li style="margin-bottom: 10px;">
-<span style="color: #008080;">Associate Engineer (DL) </span><br/>
+<span style="color: #008080;">Associate Engineer (DL Team) </span><br/>
 <strong>AstraZeneca (R&D IT)</strong>, February 2024 - Aug 2026<br/>
 <p style="padding-left: 40px; text-align: justify;"> Worked on DL based Patient Stratification in clinical trials
 </p>
 </li>
 
-
 </ul>
 
+
+
+## Internship Experience
+<ul>
+
+<li style="margin-bottom: 10px;">
+<span style="color: #008080;">Bachelors Capstone Project (AstraZeneca R&D IT Team) </span><br/>
+<strong>AstraZeneca (R&amp;D IT)</strong>, February 2024 - May 2024<br/>
+<p style="padding-left: 40px; text-align: justify;">
+Deep Synergy Prediction (<a href="https://github.com/sujaykumarmag/DSP">DSP</a>) introduces a novel approach for the drug-drug interaction task, leveraging a multi-head GIN-GAT network called Multi-Deep DDS. Benchmarked on ULTRA3G, the work evaluates performance using MRR (Mean Reciprocal Rank) and Hits@10.
+</p>
+</li>
+
+<li style="margin-bottom: 10px;">
+<span style="color: #008080;">Research Intern</span><br/>
+<strong>National Institute of Technology, Calicut</strong>, May 2023 - July 2023<br/>
+<p style="padding-left: 40px; text-align: justify;">
+Worked under the PM Gati-Shakti Scheme at <a href="https://nitc.ac.in/multidiscilplinary-centres/centre-of-excellence-in-logistics-and-supply-chain-management">NIT Calicut, Pragati</a> on forecasting electricity demand in the Delhi region. Processed reports from multiple ministries into datasets and applied time-series forecasting, feature extraction, Ridge Regression, and Lasso Regression.
+</p>
+</li>
+
+</ul>
 
 
 <!-- 
