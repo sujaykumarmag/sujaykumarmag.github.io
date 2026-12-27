@@ -44,7 +44,7 @@ Academic Funded Projects
 ======
 
 <li style="margin-bottom: 10px;">
-<span style="color: #008080;">i-Plate</span><br/>Worked with <a href="https://www.globallygi.com">GloballyGi</a> on iPlate, developing computer vision models to predict nutritional information and calories for Indian cuisines.<br/>
+<span style="color: #008080;">i-Plate</span><br/>Developed Computer-Vision based model to predict calories for Indian cuisines.<br/>
 </li>
 
 
