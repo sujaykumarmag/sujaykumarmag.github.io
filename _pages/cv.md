@@ -49,7 +49,7 @@ Academic Funded Projects
 
 
 
-<div style="position: relative; width: 100%; max-width: 400px; aspect-ratio: 16 / 9; margin: 20px 0;">
+<div style="position: relative; width: 100%; max-width: 435px; aspect-ratio: 16 / 9; margin: 20px 0;">
   <iframe
     src="https://drive.google.com/file/d/1EsglRYAjIOkXGK7LopfRnHgsxU2izneu/preview"
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
