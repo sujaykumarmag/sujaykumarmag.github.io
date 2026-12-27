@@ -13,9 +13,23 @@ Education
 ======
 * B.Tech. in CS in Data Science, Vellore Institute of Technology, Vellore, 2020-24
 
+
 Experience
 ======
 * AstraZeneca - Associate Engineer (DL) : Worked on DL based Patient Stratification in clinical trials.
+
+
+Presentations on Research Symposiums
+======
+* RAG Based Documentation Generation from code files [Genai4SE ISEC'24, IIIT Bangalore](https://genai4se.github.io/ISEC-Workshop/#CallForAbstract)
+* Finetuning and Baseline Model Development for Machine Translation with encoder-decoder and decoder-only models  [IASNLP 2024, IIIT Hyderabad]([https://ltrc.iiit.ac.in/iasnlp2024/)
+
+Attented Research Symposiums
+======
+* Research and Innovation Symposium in Computing [RISC2024, IIT Bombay](https://www.cse.iitb.ac.in/~risc2024/)
+* Nvidia AI Summit [Nvidia, Mumbai](https://www.nvidia.com/en-in/events/ai-summit/)
+* LoG Meetup by Mastercard AI Garage [LoG,IIT Delhi](https://sites.google.com/view/log2024delhi)
+
 
 Awards, Recognitons and Competitive Exams
 ======
