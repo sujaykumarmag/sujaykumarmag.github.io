@@ -47,7 +47,6 @@ Worked on deep-learning-based patient stratification in clinical trials.
 <span style="color: #008080;">Research Intern</span><br/>
 <strong>National Institute of Technology, Calicut</strong>, May 2023 - July 2023<br/>
 <p style="padding-left: 40px; text-align: justify;">
-Worked under the PM Gati Shakti Scheme at the <a href="https://nitc.ac.in/multidiscilplinary-centres/centre-of-excellence-in-logistics-and-supply-chain-management">Centre of Excellence in Logistics and Supply Chain Management, NIT Calicut</a> on forecasting electricity demand in the Delhi region. 
-</li>
+Worked under the PM Gati Shakti Scheme at the <a href="https://nitc.ac.in/multidiscilplinary-centres/centre-of-excellence-in-logistics-and-supply-chain-management">Centre of Excellence in Logistics and Supply Chain Management, NIT Calicut</a> on forecasting electricity demand in the Delhi region. </p></li>
 
 </ul>
