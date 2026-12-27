@@ -49,14 +49,30 @@ Academic Funded Projects
 
 
 
-<div style="position: relative; width: 100%; max-width: 460px; aspect-ratio: 16 / 9; margin: 20px 0;">
-  <iframe
-    src="https://drive.google.com/file/d/1EsglRYAjIOkXGK7LopfRnHgsxU2izneu/preview"
-    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
-    allow="autoplay"
-    allowfullscreen>
-  </iframe>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: center; max-width: 960px; margin: 20px 0;">
+  <img
+    src="{{ base_path }}/images/Picture1.png"
+    alt="i-Plate project architecture"
+    style="display: block; width: 100%; height: auto; border-radius: 6px;"
+  />
+
+  <div style="position: relative; width: 100%; aspect-ratio: 16 / 9;">
+    <iframe
+      src="https://drive.google.com/file/d/1EsglRYAjIOkXGK7LopfRnHgsxU2izneu/preview"
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 6px;"
+      allow="autoplay"
+      allowfullscreen>
+    </iframe>
+  </div>
 </div>
+
+<style>
+  @media (max-width: 700px) {
+    div[style*="grid-template-columns: repeat(2"] {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
 
 
 Awards, Recognitions, and Competitive Examinations
