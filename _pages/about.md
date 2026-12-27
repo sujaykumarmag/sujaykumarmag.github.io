@@ -11,36 +11,35 @@ redirect_from:
 I am currently an ML Engineer at [AstraZeneca](https://www.astrazeneca.com). 
 
 
-I hold a B.Tech degree in Computer Science from VIT University, My research interests primarily lie in the intersection of  **Applied ML Research, Trustworthy AI and Generative Modelling**. Currently, my research work focusses on building DL models on clinical trials. 
+I hold a B.Tech. degree in Computer Science from VIT University. My research interests primarily lie at the intersection of **Applied ML Research, Trustworthy AI, and Generative Modelling**. Currently, my research focuses on building deep learning models for clinical trials.
 
 
-I have worked with [Dr. Venkata Phanikrishna B](https://sites.google.com/view/venkataphanikrishnab/) in modelling 1D EEG Signals and sucessfully completed a funded project in VIT from [GloballyGI](https://www.globallygi.com) on Calorie Prediction using images.
-
-Contact email id: sujaykumar dot reddym at gmail dot com
+I have worked with [Dr. Venkata Phanikrishna B](https://sites.google.com/view/venkataphanikrishnab/) on modelling 1D EEG signals and successfully completed a funded project at VIT from [GloballyGi](https://www.globallygi.com) on calorie prediction using images.
 
 ## Work Experience
 
 <ul>
 
 <li style="margin-bottom: 10px;">
-<span style="color: #008080;">Associate Engineer (DL Team) </span><br/>
-<strong>AstraZeneca (R&D IT)</strong>, February 2024 - Aug 2026<br/>
-<p style="padding-left: 40px; text-align: justify;"> Worked on DL based Patient Stratification in clinical trials
+<span style="color: #008080;">Associate Engineer — Deep Learning Team</span><br/>
+<strong>AstraZeneca (R&amp;D IT)</strong>, February 2024 - August 2026<br/>
+<p style="padding-left: 40px; text-align: justify;">
+Worked on deep-learning-based patient stratification in clinical trials.
 </p>
 </li>
 
 </ul>
 
 
-
 ## Internship Experience
+
 <ul>
 
 <li style="margin-bottom: 10px;">
-<span style="color: #008080;">Bachelors Capstone Project (AstraZeneca R&D IT Team) </span><br/>
+<span style="color: #008080;">Bachelor’s Capstone Project — AstraZeneca R&amp;D IT Team</span><br/>
 <strong>AstraZeneca (R&amp;D IT)</strong>, February 2024 - May 2024<br/>
 <p style="padding-left: 40px; text-align: justify;">
-Deep Synergy Prediction (<a href="https://github.com/sujaykumarmag/DSP">DSP</a>) introduces a novel approach for the drug-drug interaction task, leveraging a multi-head GIN-GAT network called Multi-Deep DDS. Benchmarked on ULTRA3G, the work evaluates performance using MRR (Mean Reciprocal Rank) and Hits@10.
+<a href="https://github.com/sujaykumarmag/DSP">Deep Synergy Prediction (DSP)</a> introduces a novel approach to the drug-drug interaction task, leveraging a multi-head GIN-GAT network called Multi-Deep DDS. Benchmarked on ULTRA3G, the work evaluates performance using MRR (Mean Reciprocal Rank) and Hits@10.
 </p>
 </li>
 
@@ -48,7 +47,7 @@ Deep Synergy Prediction (<a href="https://github.com/sujaykumarmag/DSP">DSP</a>)
 <span style="color: #008080;">Research Intern</span><br/>
 <strong>National Institute of Technology, Calicut</strong>, May 2023 - July 2023<br/>
 <p style="padding-left: 40px; text-align: justify;">
-Worked under the PM Gati-Shakti Scheme at <a href="https://nitc.ac.in/multidiscilplinary-centres/centre-of-excellence-in-logistics-and-supply-chain-management">NIT Calicut, Pragati</a> on forecasting electricity demand in the Delhi region. Processed reports from multiple ministries into datasets and applied time-series forecasting, feature extraction, Ridge Regression, and Lasso Regression.
+Worked under the PM Gati Shakti Scheme at the <a href="https://nitc.ac.in/multidiscilplinary-centres/centre-of-excellence-in-logistics-and-supply-chain-management">Centre of Excellence in Logistics and Supply Chain Management, NIT Calicut</a> on forecasting electricity demand in the Delhi region. Processed reports from multiple ministries into datasets and applied time-series forecasting, feature extraction, Ridge Regression, and Lasso Regression.
 </p>
 </li>
 
@@ -137,4 +136,4 @@ Example: editing a markdown file for a talk
 
 For more info
 ------
-More info about configuring academicpages can be found in [the guide](https://academicpages.github.io/markdown/). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful. -->
+More info about configuring academicpages can be found in [the guide](https://academicpages.github.io/markdown/). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.

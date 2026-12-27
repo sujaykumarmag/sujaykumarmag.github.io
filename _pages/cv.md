@@ -28,7 +28,7 @@ Presentations at Research Symposiums
 
 <li style="margin-bottom: 10px;">
 <span style="color: #008080;">RAG-Based Documentation Generation from Code Files</span><br/>
-<strong><a href="https://genai4se.github.io/ISEC-Workshop/#CallForAbstract">GenAI4SE, ISEC 2024</a></strong>, IIIT Bangalore
+<strong><a href="https://genai4se.github.io/ISEC-Workshop/#CallForAbstract">GenAI4SE, ISEC 2024</a></strong>, IIIT Bangalore <br/>
 </li>
 
 <li style="margin-bottom: 10px;">
@@ -42,12 +42,14 @@ Presentations at Research Symposiums
 
 Academic Funded Projects
 ======
-<p style="text-align: justify;">
-Worked with <a href="https://www.globallygi.com">GloballyGi</a> on iPlate, developing computer vision models to predict nutritional information and calories for Indian cuisines.
-</p>
+
+<li style="margin-bottom: 10px;">
+<span style="color: #008080;">i-Plate</span><br/>Worked with <a href="https://www.globallygi.com">GloballyGi</a> on iPlate, developing computer vision models to predict nutritional information and calories for Indian cuisines.<br/>
+</li>
 
 
-<div style="position: relative; width: 100%; max-width: 640px; aspect-ratio: 16 / 9; margin: 20px 0;">
+
+<div style="position: relative; width: 100%; max-width: 500px; aspect-ratio: 16 / 9; margin: 20px 0;">
   <iframe
     src="https://drive.google.com/file/d/1EsglRYAjIOkXGK7LopfRnHgsxU2izneu/preview"
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
