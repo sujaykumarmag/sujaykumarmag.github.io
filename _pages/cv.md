@@ -64,6 +64,23 @@ Presented work on encoder-decoder and decoder-only models.
 </ul>
 
 
+Academic Funded Projects
+======
+<p style="text-align: justify;">
+Worked with <a href="https://www.globallygi.com">GloballyGi</a> on iPlate, developing computer vision models to predict nutritional information and calories for Indian cuisines.
+</p>
+
+
+<div style="position: relative; width: 100%; max-width: 800px; padding-bottom: 56.25%; height: 0; margin: 20px 0;">
+  <iframe
+    src="https://drive.google.com/file/d/1EsglRYAjIOkXGK7LopfRnHgsxU2izneu/preview"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+    allow="autoplay"
+    allowfullscreen>
+  </iframe>
+</div>
+
+
 Awards, Recognitions, and Competitive Examinations
 ======
 <ul>
@@ -92,7 +109,7 @@ Recognized as a finalist for a deep-learning-based audio solution developed as a
 
 </ul>
 
-
+<!-- 
 Attended Research Symposiums
 ======
 <ul>
@@ -112,7 +129,7 @@ Attended Research Symposiums
 <strong>LoG Meetup, Mastercard AI Garage, IIT Delhi</strong>
 </li>
 
-</ul>
+</ul> -->
 
 
 <!--- Skills
