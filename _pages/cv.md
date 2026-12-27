@@ -11,18 +11,18 @@ redirect_from:
 
 Education
 ======
-* B.Tech. in Computer Science and Engineering, Vellore Institute of Technology, Vellore, 2020-24
+* B.Tech. in CS in Data Science, Vellore Institute of Technology, Vellore, 2020-24
 
-Awards and Recognition
+Experience
 ======
-* Funded Project Completion
-  * iPLate Completion for AI based Calorie Estimation: [GloballyGi](https://www.globallygi.com) (Algorithm Team).
+* AstraZeneca - Associate Engineer (DL) : Worked on DL based Patient Stratification in clinical trials.
 
-* SAINYA RANAKSHETRAM 2.0
-  * Recognized as Finalist at the National Army Hackathon for audio through Deep Learning (Solo Teammate)
+Awards, Recognitons and Competitive Exams
+======
+* GATE DA - [Qualified](https://drive.google.com/file/d/1_dWz9lGAnx0zCi3tbebBfRBNVEWCjvnv/view?usp=sharing)
+* Funded Project Completion - iPLate Completion for AI based Calorie Estimation: [GloballyGi](https://www.globallygi.com) (Algorithm Team).
+* SAINYA RANAKSHETRAM 2.0 - Recognized as Finalist at the National Army Hackathon for audio through Deep Learning (Solo Teammate)
 
-* Devboomi 2.0
-  * Recognized as Finalist at IIT Roorkee Cyber Hackathon (Solo Teammate)
 
 
 <!--- Skills
